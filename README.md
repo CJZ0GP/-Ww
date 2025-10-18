@@ -4,6 +4,11 @@
 
 2.直接在ubuntu下面安装
 
+这个是结果（原来ubunt后面带有genic
+cjz@cjz-VMware-Virtual-Platform:~/桌面$ uname -r
+6.14.0
+
+
 这下面是遇到的问题
 [    2.349659] Kernel Offset: 0x1600000 from 0xffffffff81000000 (relocation ran)
 [    2.353165] ---[ end Kernel panic - not syncing: No working init found.  Try-
